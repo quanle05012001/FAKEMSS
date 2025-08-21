@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="msb_orange">#FF7A00</color>
+    <color name="overlay_bg">#CCFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="amount_hidden">•••••••••</string>
+    <string name="amount_visible">22,450,000 VND</string>
+    <string name="app_name">MSB Eye Toggle</string>
+    <string name="toggle_desc">Ẩn/Hiện số tiền</string>
+    <style name="Theme.MSB" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color ic_launcher_background
+color msb_orange
+color overlay_bg
+color white
+drawable bg_msb
+drawable ic_eye
+drawable ic_eye_off
+drawable ic_launcher_foreground
+drawable rounded_panel
+id bg
+id btnToggle
+id panel
+id tvAmount
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string amount_hidden
+string amount_visible
+string app_name
+string toggle_desc
+style Theme.MSB
